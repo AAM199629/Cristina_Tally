@@ -1,0 +1,11 @@
+# Datos de mercancía (privados — NO subir a un repo/deploy público)
+*.xlsx
+*.xls
+
+# Temporales de Office / macOS
+~$*
+.DS_Store
+
+# Node / build
+node_modules/
+scratchpad/
